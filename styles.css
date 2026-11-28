@@ -111,3 +111,8 @@ body>footer:not(.footer) .copyright{grid-column:1/-1;border-top:1px solid #25365
 .header .nav-cta::before{content:"↗";font-size:15px;line-height:1}
 @media(max-width:720px){.header .nav-wrap{gap:10px}.header .brand{gap:8px;font-size:17px;min-width:0}.header .brand img{width:36px;height:36px}.brand .brand-name{font-size:17px;letter-spacing:-.55px;gap:4px}.header .nav-cta{display:inline-flex;min-height:42px;padding:0 11px;border-radius:11px;font-size:10px;flex:none}.header .menu-btn{display:block;flex:none;padding:7px 5px;font-size:21px}.header .nav-wrap{width:calc(100% - 28px)}}
 @media(max-width:360px){.header .nav-cta{font-size:9px;padding:0 8px}.brand .brand-name{font-size:15px}}
+
+/* Footer wordmark contrast: SmartPrep white on navy footer */
+.footer .brand .brand-name,
+.footer .brand .brand-name > span:first-child{color:#ffffff!important}
+.footer .brand .brand-name .brand-axom{color:#2786df!important}
