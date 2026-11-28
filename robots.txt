@@ -1,3 +1,9 @@
 User-agent: *
 Allow: /
+
+# Keep public assets and pages crawlable.
+Allow: /styles.css
+Allow: /guides/
+Allow: /about/
+
 Sitemap: https://smartprep.bronaxis.in/sitemap.xml
