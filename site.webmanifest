@@ -1,1 +1,23 @@
-{"name":"Bronaxis | Assam CEE Guides","short_name":"Bronaxis","icons":[{"src":"/android-chrome-192x192.png","sizes":"192x192","type":"image/png"},{"src":"/android-chrome-512x512.png","sizes":"512x512","type":"image/png"}],"theme_color":"#071B42","background_color":"#F4F7FC","display":"standalone"}
+{
+  "name": "SmartPrep Axom",
+  "short_name": "SmartPrep",
+  "description": "Assam CEE 2027 preparation, free PYQs, study guides and college tools.",
+  "icons": [
+    {
+      "src": "/android-chrome-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/logo-original.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ],
+  "theme_color": "#071B42",
+  "background_color": "#071B42",
+  "display": "standalone",
+  "start_url": "/"
+}
