@@ -165,3 +165,15 @@ body>footer:not(.footer) .copyright{grid-column:1/-1;border-top:1px solid #25365
 .compare-disclaimer{padding:18px 20px;border:1px solid #d7e3ef;border-radius:14px;background:#f4f8fc;color:#52647b;font-size:12px;line-height:1.8}
 @media(max-width:720px){.guide-compare-promo{grid-template-columns:1fr;gap:20px;padding-block:42px}.guide-compare-points{grid-template-columns:1fr 1fr}.compare-grid{grid-template-columns:1fr}.compare-price-grid{grid-template-columns:1fr}.compare-hero{padding:48px 0}.compare-block{padding:40px 0}}
 @media(max-width:390px){.guide-compare-points{grid-template-columns:1fr}}
+
+
+/* Consistent, lightweight page and mobile navigation motion */
+@keyframes bronaxisPageEnter{from{opacity:.82;transform:translate3d(0,7px,0)}to{opacity:1;transform:translate3d(0,0,0)}}
+body>main{animation:bronaxisPageEnter 240ms cubic-bezier(.22,.75,.25,1) both}
+@media(max-width:720px){
+  .nav-links{display:flex;flex-direction:column;gap:0;visibility:hidden;opacity:0;pointer-events:none;transform:translate3d(0,-9px,0);max-height:0;overflow:hidden;padding:0 20px;transition:opacity 200ms ease,transform 240ms cubic-bezier(.22,.75,.25,1),max-height 240ms ease,padding 240ms ease,visibility 0s linear 240ms}
+  .nav-links.open{display:flex;visibility:visible;opacity:1;pointer-events:auto;transform:translate3d(0,0,0);max-height:420px;padding:10px 20px 18px;transition:opacity 200ms ease,transform 240ms cubic-bezier(.22,.75,.25,1),max-height 240ms ease,padding 240ms ease,visibility 0s}
+  .menu-btn{transition:transform 220ms ease,opacity 160ms ease}
+  .menu-btn:active{transform:scale(.94)}
+}
+@media(prefers-reduced-motion:reduce){body>main{animation:none!important}.nav-links,.menu-btn{transition:none!important}}
