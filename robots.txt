@@ -1,7 +1,8 @@
 User-agent: *
 Allow: /
+Disallow: /admin
 
-# Keep public assets and pages crawlable.
+# Keep public assets and guide pages crawlable.
 Allow: /styles.css
 Allow: /guides/
 Allow: /about/
