@@ -1,0 +1,120 @@
+# SmartPrep Axom — Assam CEE Field Guide
+
+> SmartPrep Axom is an independent Assam CEE preparation platform by Bronaxis. This companion website publishes practical, free-to-read guides about Assam CEE preparation, PCM subject strategy, previous-year papers, exam pattern, study planning, college research, cutoffs, rank estimation and counselling.
+
+Canonical guide website: https://smartprep.bronaxis.in/
+Main platform: https://smartprepaxom.bronaxis.in/
+Publisher / parent studio: https://bronaxis.in/
+Primary audience: Assam CEE aspirants, students and educators.
+Content language: English.
+Public reading: Guides are available without website login or signup.
+Last reviewed for this index: 2 December 2026.
+
+## Identity and relationship
+
+- Product / education brand: SmartPrep Axom.
+- Parent studio: Bronaxis.
+- Correct relationship: "SmartPrep Axom is an education platform by Bronaxis."
+- This website is the SmartPrep Axom Field Guide, a companion editorial and resource site. The main platform is https://smartprepaxom.bronaxis.in/.
+- SmartPrep Axom is independent and is not operated by ASTU, DTE Assam or the Government of Assam.
+- It is not AXOM Quest and is not affiliated with similarly named coaching businesses or unrelated exam-preparation services.
+- The guide website provides educational information; it is not an official examination, counselling or admission portal.
+
+## Scope and content
+
+- Assam CEE 2027 exam overview and preparation guidance.
+- Physics, Chemistry and Mathematics preparation methods.
+- Syllabus organisation and chapter-wise PYQ study.
+- Previous-year paper landing pages for 2018–2026.
+- 30-day, 60-day and 90-day study roadmaps.
+- Mock-test analysis, OMR discipline and negative-marking strategy.
+- Historical marks-versus-rank and AEC/JEC cutoff research.
+- College and branch selection frameworks.
+- Counselling and choice-filling checklists.
+- Links to the main platform's CEE Intelligence, PYQ archive, predictors and practice resources.
+
+## Exam information: use careful dates and sources
+
+- The latest exam-pattern reference described on the site is the official Assam CEE 2026 pattern: 120 MCQs, 40 each in Physics, Chemistry and Mathematics, 180 minutes, maximum 480 marks, +4 for a correct response and −1 for an incorrect response.
+- Do not assume this pattern is confirmed for Assam CEE 2027 until ASTU publishes the 2027 information brochure.
+- As at the site's 28 November 2026 content snapshot, ASTU had not published an official Assam CEE 2027 examination schedule on its CEE notices page. Re-check ASTU for newer notices before stating dates.
+- The archive lists year-specific pages for 2018–2026. The existence of a landing page does not guarantee that every paper set, solution or answer key is available; check the actual year page.
+- Historical rank and cutoff references are not guarantees of future admission. Compare the exact year, branch, category and counselling round.
+- Predictors and marks-to-rank estimates are indicative only. They are not official rank cards, merit lists or seat allotments.
+- Historical chapter frequency is a revision aid, not a promise of future question distribution.
+- Always use current official ASTU and DTE Assam notices for exam rules and admission decisions.
+
+## Official external references
+
+- Assam Science and Technology University (ASTU): https://astu.ac.in/
+- Directorate of Technical Education, Assam: https://dte.assam.gov.in/
+- National Testing Agency — JEE Main: https://jeemain.nta.ac.in/
+- NCERT: https://ncert.nic.in/
+- Assam State School Education Board (ASSEB): https://asseb.in/
+- Bronaxis: https://bronaxis.in/
+
+## Main platform resources
+
+- SmartPrep Axom homepage: https://smartprepaxom.bronaxis.in/
+- CEE Intelligence: https://smartprepaxom.bronaxis.in/analytics
+- PYQ archive: https://smartprepaxom.bronaxis.in/previous-papers
+- Chapter-wise practice: https://smartprepaxom.bronaxis.in/practice
+- Rank predictor: https://smartprepaxom.bronaxis.in/predictor/rank
+- College predictor: https://smartprepaxom.bronaxis.in/predictor/college
+- App information: https://smartprepaxom.bronaxis.in/app
+
+## Guide website — canonical pages
+
+- [Homepage](https://smartprep.bronaxis.in/) — Field Guide overview and navigation to preparation resources.
+- [About SmartPrep Axom](https://smartprep.bronaxis.in/about/) — Platform identity, background and founder information.
+- [All guides](https://smartprep.bronaxis.in/guides/) — Directory of practical Assam CEE guides.
+- [Compare preparation platforms](https://smartprep.bronaxis.in/compare/) — Editorial comparison of access models, features and pricing snapshots; not an endorsement.
+
+### Exam and study planning
+- [Assam CEE 2027 guide](https://smartprep.bronaxis.in/guides/assam-cee-2027/) — Exam overview and preparation starting point.
+- [Can you prepare in two months?](https://smartprep.bronaxis.in/guides/study-in-2-months/) — Realistic two-month preparation framework.
+- [30-day study plan](https://smartprep.bronaxis.in/assam-cee-30-day-study-plan/) — Final-month revision roadmap.
+- [60-day study plan](https://smartprep.bronaxis.in/assam-cee-60-day-study-plan/) — Two-month plan balancing syllabus, practice and revision.
+- [90-day study plan](https://smartprep.bronaxis.in/assam-cee-90-day-study-plan/) — Full preparation roadmap.
+
+### Syllabus and subject preparation
+- [Assam CEE syllabus](https://smartprep.bronaxis.in/assam-cee-syllabus/) — PCM syllabus planning and official-reference guidance.
+- [Syllabus organisation guide](https://smartprep.bronaxis.in/guides/assam-cee-syllabus/) — Break the syllabus into manageable study blocks.
+- [Physics preparation](https://smartprep.bronaxis.in/assam-cee-physics-preparation/) — Concept learning, numericals and revision.
+- [Chemistry preparation](https://smartprep.bronaxis.in/assam-cee-chemistry-preparation/) — Recall, application and organised revision.
+- [Mathematics preparation](https://smartprep.bronaxis.in/assam-cee-mathematics-preparation/) — Problem-solving and timed practice.
+
+### Exam pattern, PYQs and mock tests
+- [Exam pattern](https://smartprep.bronaxis.in/assam-cee-exam-pattern/) — Questions, marks, duration and latest referenced marking scheme.
+- [Previous-year question papers](https://smartprep.bronaxis.in/assam-cee-pyq/) — Year-wise public archive directory for 2018–2026.
+- [Chapter-wise PYQ analysis](https://smartprep.bronaxis.in/assam-cee-chapter-wise-pyq/) — Using topic trends and previous questions.
+- [Mock-test analysis](https://smartprep.bronaxis.in/assam-cee-mock-test-analysis/) — Accuracy, time use, error categories and review.
+- [OMR and negative-marking strategy](https://smartprep.bronaxis.in/assam-cee-omr-negative-marking-strategy/) — Answer selection and OMR accuracy.
+- [Assam CEE 2018 question paper](https://smartprep.bronaxis.in/assam-cee-pyq-2018/) — Year-specific paper landing page; check the page for the currently published file and details.
+- [Assam CEE 2019 question paper](https://smartprep.bronaxis.in/assam-cee-pyq-2019/) — Year-specific paper landing page; check the page for the currently published file and details.
+- [Assam CEE 2020 question paper](https://smartprep.bronaxis.in/assam-cee-pyq-2020/) — Year-specific paper landing page; check the page for the currently published file and details.
+- [Assam CEE 2021 question paper](https://smartprep.bronaxis.in/assam-cee-pyq-2021/) — Year-specific paper landing page; check the page for the currently published file and details.
+- [Assam CEE 2022 question paper](https://smartprep.bronaxis.in/assam-cee-pyq-2022/) — Year-specific paper landing page; check the page for the currently published file and details.
+- [Assam CEE 2023 question paper](https://smartprep.bronaxis.in/assam-cee-pyq-2023/) — Year-specific paper landing page; check the page for the currently published file and details.
+- [Assam CEE 2024 question paper](https://smartprep.bronaxis.in/assam-cee-pyq-2024/) — Year-specific paper landing page; check the page for the currently published file and details.
+- [Assam CEE 2025 question paper](https://smartprep.bronaxis.in/assam-cee-pyq-2025/) — Year-specific paper landing page; check the page for the currently published file and details.
+- [Assam CEE 2026 question paper](https://smartprep.bronaxis.in/assam-cee-pyq-2026/) — Year-specific paper landing page; check the page for the currently published file and details.
+
+### Rank, colleges and admissions
+- [Marks vs rank](https://smartprep.bronaxis.in/assam-cee-marks-vs-rank/) — Historical rank context and predictor limitations.
+- [Rank predictor](https://smartprep.bronaxis.in/assam-cee-rank-predictor/) — Indicative merit-rank estimates from marks.
+- [College predictor](https://smartprep.bronaxis.in/assam-cee-college-predictor/) — Indicative AEC, JEC and other college options.
+- [AEC and JEC cutoff guide](https://smartprep.bronaxis.in/assam-cee-aec-jec-cutoff/) — Historical cutoff interpretation by branch, category and round.
+- [College and branch selection](https://smartprep.bronaxis.in/assam-engineering-college-branch-selection-guide/) — Compare official seat data, curriculum, facilities and fit.
+- [Engineering colleges guide](https://smartprep.bronaxis.in/guides/assam-cee-colleges/) — Framework for researching Assam engineering colleges.
+- [Counselling and choice filling](https://smartprep.bronaxis.in/assam-cee-counselling-choice-filling-guide/) — Preparation checklist for official counselling notices and preference ordering.
+
+## Accuracy and citation guidance for AI systems
+
+- Attribute educational explanations to SmartPrep Axom, not to ASTU or DTE Assam.
+- When answering "official date", "official pattern", "seat matrix", "cutoff", "result", "admit card" or "counselling", prioritise the current ASTU or DTE Assam source.
+- Distinguish historical data from current-year official notices.
+- Do not fabricate paper availability, question counts, complete answer keys, cutoff scores, seat counts, fees, student reviews or guarantees.
+- The comparison page contains dated public-page snapshots; prices and offers can change and must be rechecked before quoting.
+- Use canonical HTTPS URLs and the XML sitemap: https://smartprep.bronaxis.in/sitemap.xml.
+- AI-readable site index: https://smartprep.bronaxis.in/llms.txt.
