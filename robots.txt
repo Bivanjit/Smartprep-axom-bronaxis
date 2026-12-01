@@ -7,4 +7,5 @@ Allow: /styles.css
 Allow: /guides/
 Allow: /about/
 
+# AI-readable site guide: https://smartprep.bronaxis.in/llms.txt
 Sitemap: https://smartprep.bronaxis.in/sitemap.xml
